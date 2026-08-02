@@ -28,7 +28,7 @@
 
 ---
 
-## 🛠️ Technical Arsenal
+## 🛠️ Technical 
 
 ### Languages
 <p>
